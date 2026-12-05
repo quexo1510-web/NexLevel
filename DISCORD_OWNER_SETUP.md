@@ -50,3 +50,12 @@ DATA_DIR=/data
 - Wenn ein Secret versehentlich veröffentlicht wurde: im Developer Portal regenerieren und beim Hoster ersetzen.
 - Owner-Zugriff niemals über Browser-Konsole, localStorage oder ein Profilfeld aktivieren.
 - `db.json`, `secret.key` und `media/` auf persistentem Speicher halten und sichern.
+
+
+## Authorized owners
+
+The server recognizes these two Discord user IDs as NexLevel owners:
+- `1578836974255603873`
+- `1060918980614815836`
+
+Both accounts must connect the matching Discord account to their own NexLevel account. The server verifies the Discord ID from the OAuth connection and returns `isOwner: true`; a locally edited profile role is not sufficient. `OWNER_DISCORD_IDS` may be used to add further owners without changing code.

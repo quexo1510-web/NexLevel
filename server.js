@@ -40,7 +40,9 @@ const OWNER_DISCORD_ID = String(process.env.OWNER_DISCORD_ID || '').trim();
 const OWNER_DISCORD_IDS = new Set([
   ...String(process.env.OWNER_DISCORD_IDS || '').split(/[\s,;]+/),
   OWNER_DISCORD_ID,
-  '1578836974255603873'
+  // The two authorized NexLevel owners. Keep these server-side; never trust client profile flags.
+  '1578836974255603873',
+  '1060918980614815836'
 ].map(id => String(id || '').trim()).filter(id => /^\d{17,20}$/.test(id)));
 const PUBLIC_URL = String(process.env.PUBLIC_URL || '').replace(/\/+$/, '');
 const REDIRECT_URI = process.env.DISCORD_REDIRECT_URI || `${PUBLIC_URL || 'http://localhost:' + PORT}/api/discord/oauth/callback`;
