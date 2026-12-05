@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080808" />
+  <meta name="description" content="NexLevel – Your gaming world in one place." />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="nexlevel-logo.png" type="image/png" />
+  <link rel="stylesheet" href="styles.css?v=55" />
+  <title>NexLevel — Gaming Hub</title>
+<style>.startup-error{min-height:100vh;display:grid;place-items:center;background:#080808;color:#f5f5f5;font:14px Arial;padding:24px;box-sizing:border-box}.startup-error section{width:min(760px,100%)}.startup-error h2{font-size:22px}.startup-error p{color:#aab}.startup-error pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:48vh;overflow:auto;background:#11131a;border:1px solid #292d3a;border-radius:12px;padding:14px;color:#ffb7c5;font:12px/1.5 ui-monospace,monospace}</style>
+</head>
+<body>
+  <div id="app">
+    <div class="boot"><div class="brand-mark"><img src="nexlevel-logo.png" alt="NexLevel Logo"></div><span>NexLevel</span><small>LOADING…</small></div>
+  </div>
+  <script>
+    (function () {
+      function showBootError(title, detail) {
+        var app = document.getElementById('app');
+        if (!app) return;
+        app.innerHTML = '<main class="startup-error"><section><h2>' + title + '</h2><p>Bitte sende diesen Fehlertext, damit er gezielt behoben werden kann.</p><pre id="boot-error-detail"></pre><button onclick="location.reload()" class="primary">Neu laden</button></section></main>';
+        var pre = document.getElementById('boot-error-detail');
+        if (pre) pre.textContent = String(detail || 'Unbekannter Fehler');
+      }
+      window.addEventListener('error', function (event) {
+        var detail = event.error && event.error.stack ? event.error.stack : [event.message, event.filename, event.lineno, event.colno].filter(Boolean).join('\n');
+        if (!detail || detail === 'Script error.') detail = 'Der Browser hat die Fehlerdetails verborgen. Öffne F12 → Console und kopiere die rote Fehlermeldung.';
+        showBootError('NexLevel konnte nicht starten', detail);
+      });
+      window.addEventListener('unhandledrejection', function (event) {
+        var reason = event.reason && (event.reason.stack || event.reason.message) || event.reason;
+        showBootError('NexLevel konnte nicht starten', reason || 'Nicht abgefangener Promise-Fehler');
+      });
+    })();
+  </script>
+  <script src="games.js?v=55"></script>
+  <script src="app.js?v=55"></script>
+  <script src="online.js?v=55"></script>
+  <script>
+    setTimeout(function () {
+      var app = document.getElementById('app');
+      if (app && app.querySelector('.boot')) {
+        app.innerHTML = '<main style="min-height:100vh;display:grid;place-items:center;background:#080808;color:#f5f5f5;font:14px Arial;padding:24px;text-align:center"><section><h2>NexLevel lädt ungewöhnlich lange</h2><p style="color:#aab">Prüfe, ob app.js geladen werden konnte. Versuche anschließend einen Hard Reload (Strg + F5).</p><button onclick="location.reload()" style="padding:12px 18px;border:0;border-radius:10px;background:#8b5cf6;color:white;font-weight:bold">Neu laden</button></section></main>';
+      }
+    }, 7000);
+  </script>
+</body>
+</html>

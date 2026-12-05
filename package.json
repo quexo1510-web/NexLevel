@@ -1,0 +1,9 @@
+{
+  "name": "nexlevel",
+  "version": "56.0.0",
+  "private": true,
+  "description": "NexLevel Gaming Hub – Konten, Freunde, Chats, Clans (ohne externe Abhängigkeiten)",
+  "main": "server.js",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js", "test": "node tests/api.test.js" }
+}

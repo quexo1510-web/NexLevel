@@ -1,0 +1,26 @@
+// NexLevel game catalog (stand: 3 Dec 2026). Edit freely — each game points to assets/games/<slug>.svg.
+// To use an official logo/key-art, just replace that SVG (or change `img` to a .png/.webp/.jpg path).
+window.NL_GAMES=[
+ {"name": "Grand Theft Auto VI", "slug": "gta-vi", "genre": "Open World · Action", "tag": "JUST LAUNCHED", "img": "assets/games/gta-vi.svg", "cats": ["new", "action"], "hype": true, "players": "Live player count unavailable"},
+ {"name": "ARC Raiders", "slug": "arc-raiders", "genre": "Extraction Shooter", "tag": "HYPE", "img": "assets/games/arc-raiders.svg", "cats": ["new", "shooter", "coop"], "hype": true, "players": "Live player count unavailable"},
+ {"name": "Battlefield 6", "slug": "battlefield-6", "genre": "Military Shooter", "tag": "HYPE", "img": "assets/games/battlefield-6.svg", "cats": ["new", "shooter"], "hype": true, "players": "Live player count unavailable"},
+ {"name": "Marvel Rivals", "slug": "marvel-rivals", "genre": "Hero Shooter", "tag": "TRENDING", "img": "assets/games/marvel-rivals.svg", "cats": ["new", "shooter", "f2p"], "hype": true, "players": "Live player count unavailable"},
+ {"name": "Call of Duty: Warzone", "slug": "warzone", "genre": "Battle Royale", "tag": "TRENDING", "img": "assets/games/warzone.svg", "cats": ["shooter", "f2p"], "hype": true, "players": "Live player count unavailable"},
+ {"name": "Counter-Strike 2", "slug": "counter-strike-2", "genre": "Tactical Shooter", "tag": "#1 ON STEAM", "img": "assets/games/counter-strike-2.svg", "cats": ["shooter", "f2p"], "hype": true, "players": "Live player count unavailable"},
+ {"name": "Palworld", "slug": "palworld", "genre": "Survival · Creature Collection", "tag": "POPULAR", "img": "assets/games/palworld.svg", "cats": ["survival", "coop"], "hype": false, "players": "Live player count unavailable"},
+ {"name": "Slay the Spire 2", "slug": "slay-the-spire-2", "genre": "Roguelike Deckbuilder", "tag": "POPULAR", "img": "assets/games/slay-the-spire-2.svg", "cats": ["new", "action"], "hype": false, "players": "Live player count unavailable"},
+ {"name": "Resident Evil Requiem", "slug": "resident-evil-requiem", "genre": "Survival Horror", "tag": "AWARD NOMINEE", "img": "assets/games/resident-evil-requiem.svg", "cats": ["new", "action"], "hype": true, "players": "Live player count unavailable"},
+ {"name": "007 First Light", "slug": "007-first-light", "genre": "Stealth Action", "tag": "AWARD NOMINEE", "img": "assets/games/007-first-light.svg", "cats": ["new", "action"], "hype": true, "players": "Live player count unavailable"},
+ {"name": "Control Resonant", "slug": "control-resonant", "genre": "Action Adventure", "tag": "AWARD NOMINEE", "img": "assets/games/control-resonant.svg", "cats": ["new", "action"], "hype": true, "players": "Live player count unavailable"},
+ {"name": "Phantom Blade Zero", "slug": "phantom-blade-zero", "genre": "Action RPG", "tag": "AWARD NOMINEE", "img": "assets/games/phantom-blade-zero.svg", "cats": ["new", "action"], "hype": true, "players": "Live player count unavailable"},
+ {"name": "The Legend of Zelda: Ocarina of Time", "slug": "zelda-ocarina-of-time", "genre": "Action Adventure", "tag": "AWARD NOMINEE", "img": "assets/games/zelda-ocarina-of-time.svg", "cats": ["new", "action"], "hype": true, "players": "Live player count unavailable"},
+ {"name": "NBA 2K27", "slug": "nba-2k27", "genre": "Sports", "tag": "NEW SEASON", "img": "assets/games/nba-2k27.svg", "cats": ["sports"], "hype": false, "players": "Live player count unavailable"},
+ {"name": "League of Legends", "slug": "league-of-legends", "genre": "MOBA", "tag": "POPULAR", "img": "assets/games/league-of-legends.svg", "cats": ["f2p"], "hype": false, "players": "Live player count unavailable"},
+ {"name": "Escape from Duckov", "slug": "escape-from-duckov", "genre": "Extraction Survival", "tag": "POPULAR", "img": "assets/games/escape-from-duckov.svg", "cats": ["survival"], "hype": false, "players": "Live player count unavailable"},
+ {"name": "Fortnite", "slug": "fortnite", "genre": "Battle Royale", "tag": "TRENDING", "img": "assets/games/fortnite.svg", "cats": ["shooter", "f2p"], "hype": true, "players": "Live player count unavailable"},
+ {"name": "Minecraft", "slug": "minecraft", "genre": "Sandbox · Survival", "tag": "COMMUNITY", "img": "assets/games/minecraft.svg", "cats": ["survival", "coop"], "hype": false, "players": "Live player count unavailable"},
+ {"name": "Valorant", "slug": "valorant", "genre": "Tactical Shooter", "tag": "COMPETITIVE", "img": "assets/games/valorant.svg", "cats": ["shooter", "f2p"], "hype": false, "players": "Live player count unavailable"},
+ {"name": "Roblox", "slug": "roblox", "genre": "Create · Play · Connect", "tag": "POPULAR", "img": "assets/games/roblox.svg", "cats": ["f2p", "coop"], "hype": false, "players": "Live player count unavailable"},
+ {"name": "Rocket League", "slug": "rocket-league", "genre": "Sports · Racing", "tag": "ARCADE", "img": "assets/games/rocket-league.svg", "cats": ["sports", "f2p"], "hype": false, "players": "Live player count unavailable"},
+ {"name": "Apex Legends", "slug": "apex-legends", "genre": "Battle Royale", "tag": "ACTION", "img": "assets/games/apex-legends.svg", "cats": ["shooter", "f2p"], "hype": false, "players": "Live player count unavailable"},
+];
